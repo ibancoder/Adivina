@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Juego de Adivina la Palabra - Adivina la palabra secreta letra por letra." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="stylesheet" href="styles.css" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Exo+2:ital,wght@0,100..900;1,100..900&family=Oranienbaum&family=Orbitron&display=swap"
+        rel="stylesheet">
+    <title>Adivina la Palabra</title>
+</head>
+
+<body>
+    <div class="container">
+        <h1>Adivina la Palabra</h1>
+        <p>Intenta adivinar la palabra secreta letra por letra.</p>
+
+        <div class="mode-container" role="radiogroup" aria-label="Modos de Juego">
+            <label>
+                <input type="radio" name="mode" value="easy" checked>
+                Modo Fácil</label>
+            <label>
+                <input type="radio" name="mode" value="medium">
+                Modo Medio</label>
+            <label><input type="radio" name="mode" value="hard">
+                Modo Difícil
+            </label>
+        </div>
+
+        <div id="game">
+            <div id="current-word" aria-live="polite" aria-atomic="true"></div>
+            <div class="input-row">
+                <input type="text" id="letter-input" maxlength="1" aria-label="Ingresa una letra" autocomplete="off" />
+                <button id="btnSubmit" aria-label="Enviar letra">Enviar</button>
+            </div>
+            <div class="message" id="message">❌ Letra incorrecta</div>
+            <div class="counter">Errores: <span id="errors">0</span> / <span id="max-errors">5</span></div>
+            <div id="score">Puntuación: 0</div>
+            <button id="btnRestart" aria-label="Reiniciar">Reiniciar Juego</button>
+        </div>
+        <div class="footer">
+            <p>Desarrollado por IbanC0D3R - 2025</p>
+        </div>
+
+        <script src="app.js"></script>
+
+</body>
+
+</html>
