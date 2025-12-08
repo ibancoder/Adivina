@@ -65,6 +65,7 @@ async function iniciarJuego() {
   scoreDisplay.textContent = `Puntuacion: ${score}`;
   messageDisplay.style.display = "none";
   currentWordDisplay.classList.remove("win");
+  currentWordDisplay.style.color = "";
   btnRestart.style.display = "none";
   letterInput.disabled = false;
   btnSubmit.disabled = false;
